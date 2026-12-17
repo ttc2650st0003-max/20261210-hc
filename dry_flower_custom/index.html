@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <title>MONSTER ENERGY LIFE</title>
+  <meta name="description" content="モンスターエナジーを紹介するファンサイト。定番フレーバーから新作までラインナップを掲載。">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="img/favicon.ico">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="stylesheet" href="https://unpkg.com/ress/dist/ress.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- すぐに確認できる簡易CSS（外部ファイルに移す場合は削除してください） -->
+  <style>
+    body {
+      background-color: #0b0b0b;
+      color: #f0f0f0;
+      font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", sans-serif;
+      line-height: 1.7;
+    }
+    .wrapper {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 0 4%;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 24px 4%;
+    }
+    .logo a {
+      color: #95d600;
+      font-size: 1.5rem;
+      font-weight: 900;
+      letter-spacing: 0.08em;
+      text-decoration: none;
+    }
+    .navi {
+      display: flex;
+      gap: 24px;
+      list-style: none;
+    }
+    .navi a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.2s;
+    }
+    .navi a:hover {
+      color: #95d600;
+    }
+    .main-visual img {
+      width: 100%;
+      height: 450px;
+      object-fit: cover;
+      border-radius: 4px;
+      background-color: #1a1a1a;
+      display: block;
+    }
+    .introduction {
+      text-align: center;
+      margin: 60px 0;
+    }
+    .catchphrase {
+      font-size: 1.8rem;
+      font-weight: bold;
+      color: #95d600;
+      margin-bottom: 16px;
+    }
+    .section-title {
+      margin-bottom: 24px;
+      border-left: 4px solid #95d600;
+      padding-left: 12px;
+    }
+    .section-title .en {
+      display: block;
+      font-size: 1.6rem;
+      font-weight: 900;
+      letter-spacing: 0.05em;
+    }
+    .section-title .ja {
+      display: block;
+      font-size: 0.85rem;
+      color: #95d600;
+    }
+    #profile {
+      display: flex;
+      align-items: center;
+      gap: 40px;
+      margin-bottom: 80px;
+    }
+    #profile .img, #profile .detail {
+      flex: 1;
+    }
+    #profile img {
+      width: 100%;
+      border-radius: 4px;
+      background-color: #1a1a1a;
+    }
+    #works {
+      margin-bottom: 80px;
+    }
+    .works-list {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      list-style: none;
+    }
+    .works-list li {
+      background-color: #161616;
+      border: 1px solid #2a2a2a;
+      border-radius: 4px;
+      overflow: hidden;
+      text-align: center;
+    }
+    .works-list img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      display: block;
+    }
+    .works-list p {
+      padding: 12px;
+      font-size: 0.9rem;
+      font-weight: bold;
+      color: #95d600;
+    }
+    footer {
+      text-align: center;
+      padding: 32px 0;
+      border-top: 1px solid #222;
+      color: #777;
+    }
+    @media (max-width: 768px) {
+      #profile { flex-direction: column; }
+      .works-list { grid-template-columns: repeat(2, 1fr); }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="wrapper">
+    <h1 class="logo">
+      <a href="index.html">
+        <!-- ロゴ画像を使う場合はこちらをコメント解除 -->
+        <!-- <img src="img/monster-logo.svg" alt="MONSTER ENERGY LIFE"> -->
+        MONSTER ENERGY LIFE
+      </a>
+    </h1>
+
+    <nav>
+      <ul class="navi">
+        <li><a href="#profile">About</a></li>
+        <li><a href="#works">Lineup</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="wrapper">
+    <div class="main-visual">
+      <img src="img/12a6e5e2-0a24-41fb-9d09-c31975aa341b.webp" alt="モンスターエナジー メインビジュアル">
+    </div>
+
+    <div class="introduction">
+      <p class="catchphrase">
+        Unleash The Beast! 野性を解き放て。
+      </p>
+
+      <p class="text">
+        圧倒的な刺激と独自のエナジーブレンドで、世界中のアスリートやゲーマーに愛されるモンスターエナジー。<br>
+        ここ一番の集中力やパフォーマンスが欲しいとき、あなたも1本手に取ってみませんか？
+      </p>
+    </div>
+
+    <section id="profile">
+      <div class="img">
+        <img src="img/ff0a06d0-c1cc-4834-ab9b-bb388c311044.webp" alt="モンスターエナジー イメージ">
+      </div>
+
+      <div class="detail">
+        <h2 class="section-title">
+          <span class="en">About</span>
+          <span class="ja">モンスターについて</span>
+        </h2>
+
+        <p>
+          2002年にアメリカで誕生したエナジードリンクブランドです。<br>
+          カフェイン、アルギニン、高麗人参、カルニチン、ビタミンB群などを独自に配合。強烈な飲みごたえと多彩なフレーバー展開が魅力です。
+        </p>
+      </div>
+    </section>
+
+    <section id="works">
+      <h2 class="section-title">
+        <span class="en">Lineup</span>
+        <span class="ja">フレーバー一覧</span>
+      </h2>
+
+      <ul class="works-list">
+        <li>
+          <img src="img/1186276a-a7e1-4b0f-8658-b62aa3fb4cfe.webp" alt="モンスターエナジー（オリジナル）">
+          <p>Original（オリジナル）</p>
+        </li>
+        <li>
+          <img src="img/8f5bfc87-8516-46df-8c94-bdd0cec8fcf0.webp" alt="モンスター ウルトラ">
+          <p>Ultra（ゼロシュガー）</p>
+        </li>
+        <li>
+          <img src="img/c910c515-0eac-4388-97a7-c4c79c526d30.webp" alt="モンスター パイプラインパンチ">
+          <p>Pipeline Punch</p>
+        </li>
+        <li>
+          <img src="img/9f8bf29c-7d93-40df-977b-7dbb6639e8f7.webp" alt="モンスター マンゴーロコ">
+          <p>Mango Loco</p>
+        </li>
+        <li>
+          <img src="img/e9108900-864e-4339-8c21-6e458cf41dfd.webp" alt="モンスター ウルトラバイオレット">
+          <p>Khaotic（カオス）</p>
+        </li>
+        <li>
+          <img src="img/78986497-eb23-4dd0-96b9-c47598ded587.webp" alt="モンスター ウルトラパラダイス">
+          <p>Ultra Paradise</p>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="wrapper">
+    <small class="copyright">&copy; Monster Energy Fan Site.</small>
+  </footer>
+</body>
+
+</html>
